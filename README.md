@@ -2,7 +2,7 @@
 
 Zhipu GLM Coding Plan (open.bigmodel.cn) with the Z Code client identity
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.GLMCodingPlanCN` on Linux x86-64. Desktop identifies this package as `glm-coding-plan-cn`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.GLMCodingPlanCN` on Linux x86-64. Desktop identifies this package as `glm-coding-plan-cn`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.

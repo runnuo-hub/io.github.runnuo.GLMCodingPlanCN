@@ -1,0 +1,5 @@
+schema = 1
+id = "com.hihusky.GLMCodingPlanCN"
+name = "GLM Coding Plan (CN)"
+summary = "Zhipu GLM Coding Plan (open.bigmodel.cn) with the Z Code client identity"
+developer = "com.hihusky"

@@ -1,0 +1,10 @@
+schema = 1
+id = "com.hihusky.GLMCodingPlanCN"
+runtime_id = "glm-coding-plan-cn"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "ca9043a2b34a01e430b0a9371bab28b8fa4da2c67bda34c3ee0b90d4e5b1452f"
+
+[files]
+"provider.toml" = "36ffdca00dacffaf1a77f9d411d593a4a9bb96576d2e85a5f807ffbc3381ab68"
